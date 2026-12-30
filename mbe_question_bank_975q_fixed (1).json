@@ -1226,10 +1226,10 @@
       "Cannot recover the $500, even if he returns the dog, because he did not have knowledge of the offer when he found the dog.",
       "Cannot recover the $500 because the dog owner’s promise was not represented by a signed memorandum."
     ],
-    "answer": 1,
-    "rule": "For a unilateral contract, the offeree must have knowledge of the offer before completing the requested performance to accept the offer.",
-    "koSummary": "【핵심 요약】 보상 광고와 같은 일방적 계약(unilateral contract)의 경우, 수행을 완료하기 전에 제안의 존재를 알고 있어야만 보상을 청구할 수 있습니다. 남자는 개를 찾았을 때 보상 광고를 몰랐으므로 계약이 성립하지 않습니다.",
-    "explanation": "(C) is correct. In a unilateral contract where performance is the requested acceptance, the offeree must know of the offer before completing the performance to form a valid contract. Since the man found the dog before learning of the reward offer, he cannot accept an offer he did not know existed. (A) and (B) are incorrect because the man did not accept the offer. (D) is incorrect because offers for unilateral contracts do not require a signed memorandum (Statute of Frauds is not applicable to a $500 reward that can be performed within one year)."
+    "answer": 2,
+    "rule": "An offeree must have knowledge of a reward offer prior to completing the requested performance in order to accept the offer and form a binding unilateral contract.",
+    "koSummary": "【핵심 요약】 보과금 등 일방계약(Unilateral Contract)의 청약에 응하려면, 성과를 완료하기 전에 청약의 존재를 알고 있어야 합니다. 따라서 개를 찾을 당시 광고를 몰랐던 남자는 보상금을 받을 수 없습니다.",
+    "explanation": "(C) is correct. To accept an offer for a unilateral contract (such as a reward), the offeree must have knowledge of the offer before completing the requested performance. Here, the man found the dog before reading the advertisement, so he could not accept an offer he did not know existed. (A) and (B) are incorrect because knowledge prior to completion of performance is required. (D) is incorrect because the Statute of Frauds does not apply to this unilateral contract."
   },
   {
     "id": "USR-1798196247179-4-808",
@@ -1851,9 +1851,9 @@
       "No, because there is no reasonable expec- tation of privacy in the smell of one’s suitcase. 66. CRIMINAL LAW & PROCEDURE QUESTIONS"
     ],
     "answer": 0,
-    "rule": "Under the Fourth Amendment, a physical intrusion into a constitutionally protected area (the home) to conduct a search requires a warrant or a valid exception, such as consent or exigent circumstances.",
-    "koSummary": "【핵심 요약】 경찰이 영장 없이 주거지의 문턱을 넘어 침입하여 개를 활용해 수색을 진행한 것은 주거에 대한 위법한 수색입니다. 피고인의 거절에도 불구하고 강제로 문을 넘은 행위는 4차 수정헌법 위반이므로 증거는 배제되어야 합니다.",
-    "explanation": "(A) is the correct answer. The police officer's entry into the doorway after consent was denied constitutes a physical trespass into the curtilage/home, violating the Fourth Amendment (see Florida v. Jardines). Since there was no warrant, no consent, and no exigency, the search was unconstitutional. (B) is less precise than (A). (C) is wrong because the search occurred before the arrest. (D) is incorrect because even if there is no expectation of privacy in a scent, the police achieved that scent by unlawfully trespassing into the home."
+    "rule": "Under the Fourth Amendment, a physical entry into a home without a warrant, consent, or exigent circumstances is per se unreasonable; evidence obtained via an unlawful entry (trespass) is fruit of the poisonous tree.",
+    "koSummary": "【핵심 요약】 경찰이 거주자의 거부 의사를 무시하고 문턱을 넘은 행위는 헌법상 불법 주거 침입(trespass)에 해당합니다. 영장이나 예외적 상황(긴급 상황 등) 없이 이루어진 위법한 침입을 통해 확보된 증거는 독수독과 이론에 따라 배제되어야 합니다.",
+    "explanation": "(A) is the correct answer. The Fourth Amendment protects the sanctity of the home, and police may not enter without a warrant, consent, or exigent circumstances. By stepping into the doorway after consent was explicitly denied, the officer committed an unlawful trespass. Because the subsequent dog sniff and search were products of this unlawful entry, the evidence must be suppressed. (B) is less precise than (A) because (A) correctly identifies the constitutional deficiency (lack of exigency). (C) is incorrect because the search preceded the arrest, and the search cannot be justified as incident to an arrest that had not yet occurred. (D) is incorrect because the lawful location of the officer is a prerequisite to the plain smell doctrine; here, the officer's presence was unlawful."
   },
   {
     "id": "USR-1798196287386-18-527",
@@ -2507,9 +2507,9 @@
       "Yes, because the lease is for one month and the house is furnished."
     ],
     "answer": 3,
-    "rule": "Under the common law exception for short-term leases of furnished dwellings, a landlord is liable for latent defects even if they are unaware of them, because the tenant has no realistic opportunity to inspect.",
-    "koSummary": "【핵심 요약】 가구가 비치된 주택을 단기간 임대하는 경우, 임대인은 잠재적 결함에 대해 엄격한 책임을 집니다. 임차인이 임대 기간이 짧아 시설을 제대로 검사할 기회가 없으므로, 임대인은 임차인의 안전을 보장할 의무가 있습니다.",
-    "explanation": "Generally, a landlord is not liable for latent defects unless they know or should know of them. However, there is a well-established exception for short-term leases of furnished dwellings. In such cases, the landlord is held liable for injuries caused by defects, even if the landlord was unaware of them and could not have discovered them by reasonable inspection. The rationale is that the tenant is renting the premises for immediate use and has no realistic opportunity to inspect for defects. (A) and (B) are wrong because they rely on the general rule, ignoring the specific exception. (C) is wrong because the warranty of habitability is a distinct concept."
+    "rule": "Under the common law exception for short-term leases of furnished dwellings, a landlord is strictly liable for injuries caused by defects in the premises, regardless of whether the landlord knew or should have known of the defect.",
+    "koSummary": "【핵심 요약】 단기 임대되는 가구가 비치된 주택의 경우, 임대인은 임차인이 주택을 즉시 사용할 것으로 예상되므로 검사할 기회가 없다고 보아 하자로부터 발생하는 손해에 대해 무과실 책임을 집니다. 따라서 임대인이 하자 여부를 몰랐더라도 손해배상 책임이 있습니다.",
+    "explanation": "(D) is the correct answer. A specific common law exception exists for the short-term rental of furnished dwellings (like vacation cottages). Because the tenant is expected to use the property immediately and has no meaningful opportunity to inspect it, the landlord is held strictly liable for injuries caused by dangerous conditions, even if the landlord was unaware of the defect and could not have discovered it through reasonable inspection. (A) and (B) are incorrect because they apply general landlord-tenant negligence rules which do not apply to this specific exception. (C) is incorrect because the implied warranty of habitability is a contractual remedy (e.g., rent abatement) rather than the source of tort liability for personal injuries in this context."
   },
   {
     "id": "USR-1798196354252-9-455",
@@ -2730,10 +2730,10 @@
       "The bank may foreclose on the land, or it may sue the third party on the underlying debt.",
       "The bank may foreclose on the land, or it may elect to sue either the buyer or the third party on the underlying debt."
     ],
-    "answer": 3,
-    "rule": "When a buyer takes 'subject to' a mortgage, the buyer is not personally liable on the debt, but the original borrower remains personally liable. The lender may foreclose on the property regardless of who owns it or may sue the original borrower on the promissory note.",
-    "koSummary": "【핵심 요약】 'subject to' 조건으로 매수하면 매수인은 대출금에 대한 개인적 책임이 없으며, 원래 차용인(매도인)이 여전히 채무에 대해 책임을 집니다. 따라서 은행은 담보물에 대해 경매를 진행하거나 원 차용인(매도인)을 상대로 소송을 제기할 수 있습니다.",
-    "explanation": "(B) is correct. When a third party takes 'subject to' a mortgage, they do not assume the debt and are not personally liable; the original buyer remains liable on the note. Therefore, the bank retains the right to foreclose on the property (an *in rem* action) or to sue the original buyer (the obligor on the note). The bank cannot sue the third party because they did not assume the debt. (A) is wrong because the bank can sue the original buyer. (C) and (D) are wrong because they incorrectly imply the third party is personally liable on the debt."
+    "answer": 1,
+    "rule": "When a grantee takes land 'subject to' a mortgage, the grantee does not assume personal liability for the debt; the original mortgagor remains personally liable, and the mortgagee may foreclose on the property or sue the original mortgagor on the underlying note.",
+    "koSummary": "【핵심 요약】 'subject to'(부채 인수 없는 매수)로 부동산을 양수받은 제3자는 대출금에 대한 개인적 책임이 없으며, 원래의 채무자(매도인)만이 채무 변제 책임을 집니다. 따라서 은행은 부동산에 대한 저당권 실행(foreclosure)을 하거나, 원래의 매도인을 상대로 소송을 제기할 수 있습니다.",
+    "explanation": "(B) is correct. When a grantee takes 'subject to' a mortgage, they are not personally liable on the mortgage debt. The original mortgagor remains personally liable on the note. Therefore, the mortgagee can foreclose on the property (*in rem*) or sue the original mortgagor on the note. The mortgagee cannot sue the third party because the third party never assumed the debt. (A) is incorrect because the bank can sue the original buyer. (C) and (D) are incorrect because the third party is not personally liable on the debt."
   },
   {
     "id": "USR-1798196354252-23-592",
@@ -3408,22 +3408,6 @@
     "explanation": "(D) is correct because under the Blockburger test, two offenses are different if each contains an element that the other does not. Conspiracy requires an agreement, which the substantive offense of possession does not. Possession requires actual or constructive control, which conspiracy does not. Therefore, they are not the 'same offense' for Double Jeopardy purposes. (A) and (B) are incorrect because the Double Jeopardy and Due Process clauses do not prevent separate trials or punishments for conspiracy and the completed crime. (C) is an overstatement; Double Jeopardy can apply to separate statutes if they fail the Blockburger test, but here they pass."
   },
   {
-    "id": "USR-1798196441320-16-780",
-    "subject": "Evidence",
-    "source": "100 Question MBE Diagnostic Exam QUESTIONS.pdf Q16",
-    "stem": "A defendant calls a secretary present at a meeting between the defendant and the plain- tiff in which attempts were made to negotiate a settlement. The secretary offers to testify that the plaintiff said at the meeting, “Well, maybe it wasn’t fraud—I’ll settle for refund of the purchase price plus $50,000.” The plaintiff objects. The offered testimony is:",
-    "options": [
-      "Admissible as a statement by a party- opponent.",
-      "Admissible, because statements made in the course of settlement negotiations are admis- sible where relevant, even though offers to compromise are excluded.",
-      "Inadmissible, because of public policy.",
-      "Inadmissible, because the statement was made in the office of the defendant, an attorney, and hence privileged.   MBE PREVIEW DIAGNOSTIC EXAM 11."
-    ],
-    "answer": 2,
-    "rule": "Federal Rule of Evidence 408 excludes statements made during compromise negotiations when offered to prove the validity or amount of a disputed claim.",
-    "koSummary": "【핵심 요약】 합의 협상 과정에서 이루어진 진술이나 제안은 해당 청구의 유효성이나 금액을 증명하기 위한 증거로 사용할 수 없다(FRE 408). 따라서 원고의 발언은 공공 정책상 증거로 허용되지 않는다.",
-    "explanation": "(C) is correct because FRE 408 excludes evidence of settlement offers and statements made during settlement negotiations to prove or disprove the validity or amount of a disputed claim. This rule is based on the public policy of encouraging open communication and out-of-court settlements. (A) is incorrect because even if a statement is a party-opponent admission, Rule 408 takes precedence as a specific exclusionary rule. (B) is incorrect because modern FRE 408 excludes both the offer itself and related statements of fact or conduct. (D) is incorrect because the presence of a secretary (third party) and the lack of an attorney-client relationship between plaintiff and defendant prevents the attorney-client privilege from applying."
-  },
-  {
     "id": "USR-1798196441320-17-715",
     "subject": "Con Law",
     "source": "100 Question MBE Diagnostic Exam QUESTIONS.pdf Q17",
@@ -3678,22 +3662,6 @@
     "rule": "A remainder is vested if the person is born and the interest is not subject to a condition precedent; the Rule Against Perpetuities does not apply to vested remainders even if the preceding life estate (to an 'unborn widow') is subject to the rule.",
     "koSummary": "【핵심 요약】 조카의 잔여권은 출생 시 확정(vested)되었으며, 비록 '미망인'이 누구인지 확정되지 않아 미망인의 생애권은 영구제한 금지 원칙(RAP)에 저촉될 여지가 있으나, 이미 확정된 조카의 잔여권에는 영향을 주지 않는다. 따라서 사망한 조카의 지분은 유언에 따라 인도주의 협회로 승계되고, 생존한 조카와 함께 지분을 공유한다.",
     "explanation": "(A) is correct. The conveyance created: 1) A life estate in the brother. 2) A contingent remainder in the widow (contingent because she is not yet identified). 3) A vested remainder subject to open in the brother's children. When the niece and nephew were born, their interests vested. Although the 'unborn widow' rule might invalidate the widow's interest under RAP in some contexts, the children's remainder vested immediately upon birth and was not subject to a condition precedent. The nephew’s vested interest is devisable; thus, his half passes to the humane society. The niece and the humane society hold the remainder, subject to the widow's life estate (if valid) or following the brother's death."
-  },
-  {
-    "id": "USR-1798196441322-33-248",
-    "subject": "Real Property",
-    "source": "100 Question MBE Diagnostic Exam QUESTIONS.pdf Q33",
-    "stem": "A landowner conveyed his parcel of land “to my sister and her heirs so long as it is used for residential purposes, but if it is ever used for other than residential purposes, then to the local community center.” Five years later, the landowner died, devising all of his real estate to his friend and leaving his daughter as his only heir. The following year, the landowner’s sister and the landowner’s daughter entered into a contract with a third party to sell the parcel to him in fee simple for $100,000. After examining title, the third party refused to perform under the contract because he believed the sister and the daughter could not deliver good title. The jurisdiction follows the common law Rule Against Perpetuities and has a statute providing that all future estates and interests are alienable, descendible, and devisable in the same manner as possessory estates and interests. If the sister and the daughter sue the third party for specific performance, their request will be:",
-    "options": [
-      "Granted, because the sister owns the parcel in fee simple.",
-      "Granted, because the sister and the daughter together own the parcel in fee simple.",
-      "Denied, because the local community center has a valid interest in the parcel.",
-      "Denied, because the friend has a valid interest in the parcel.   MBE PREVIEW DIAGNOSTIC EXAM 19."
-    ],
-    "answer": 0,
-    "rule": "Under the Rule Against Perpetuities, an executory interest is void if it could vest more than 21 years after a life in being; if voided, the preceding interest becomes a fee simple determinable or fee simple absolute depending on the language.",
-    "koSummary": "【핵심 요약】 지역 커뮤니티 센터가 가진 집행적 권리는 영구제한 금지 원칙(RAP)에 의해 무효이다. 이 경우 'so long as' 구문이 살아있어 소유권은 자동 복귀(possibility of reverter)가 가능한 확정적 수의권(fee simple determinable)이 되며, 양도 가능한 장래 이권에 관한 법률에 따라 원 소유자의 권리는 현재 누이가 단독으로 또는 상속인과의 합의로 처분 가능하다. 다만 RAP로 인해 집행적 권리가 탈락하면 조건부 권리자가 없어져 사실상 누이가 완전한 소유권을 행사한다.",
-    "explanation": "(A) is correct. The gift to the community center violates RAP because the land might stop being used for residential purposes centuries later. Striking the void executory interest leaves the sister with a fee simple determinable. In most jurisdictions, the remaining possibility of reverter stays with the grantor (landowner). However, if the sister and daughter (the heir) or friend (the devisee) join, they can convey fee simple. Specifically, if the executory interest is struck, many courts treat the remaining interest as a fee simple absolute if the limitation is deemed part of the void gift, but even as a FSD, the sister possesses the current estate. (A) is the best answer as the sister's title is marketable once the void interest is cleared."
   },
   {
     "id": "USR-1798196441323-34-985",
